@@ -2,18 +2,16 @@
 
 Combining state-level crime statistics with American Community Survey economic data to test whether states with lower income and higher poverty see higher property crime rates.
 
-**Stack:** Python · pandas · requests · matplotlib
-**Scope:** 50 states, 2010 to 2019, 510 rows across 16 variables after joining
+- **Stack |** Python · pandas · requests · matplotlib
+- **Scope |** 50 states, 2010 to 2019, 510 rows across 16 variables after joining
 
 ---
 
 ## Overview
 
-The analytical question is straightforward. The work is in getting two unrelated datasets into a state where the question can be asked at all.
+**Research Question:** Do states with lower income and higher poverty tend to have higher crime rates?
 
-**Research question:** Do states with lower income and higher poverty tend to have higher crime rates?
-
-This project is primarily about data quality. Two sources, collected by different organizations using different methods, had to be assessed, cleaned, and joined before any analysis was possible. Every issue found is documented with how it was detected, why it mattered, and how it was resolved.
+This project is primarily about data quality. Two sources, collected by different organizations using different methods, had to be assessed, cleaned, and joined before any analysis was possible. Every issue found was documented with how it was detected, why it mattered, and how it was resolved.
 
 ## Data Sources
 
@@ -53,11 +51,11 @@ Raw copies of both datasets were preserved before cleaning so the originals rema
 
 ![Property crime compared to poverty rate](images/poverty_vs_property_crime.png)
 
-As poverty rate increases, property crime per 100,000 residents increases. The relationship is not linear and there is substantial spread, but the direction is consistent across the range.
+- As poverty rate increases, property crime per 100,000 residents increases. The relationship is not linear and there is substantial spread, but the direction is consistent across the range.
 
 ![Property crime compared to median household income](images/income_vs_property_crime.png)
 
-As median household income increases, property crime per 100,000 residents decreases. The trend holds across most of the data with a visible cluster of high-crime outliers at higher income levels.
+- As median household income increases, property crime per 100,000 residents decreases. The trend holds across most of the data with a visible cluster of high-crime outliers at higher income levels.
 
 Both relationships are correlational. Neither identifies a causal effect, and neither controls for population density, urbanization, or reporting differences between states.
 
